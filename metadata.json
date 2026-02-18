@@ -1,0 +1,7 @@
+{
+  "name": "US Driver Legal Rights Guard",
+  "description": "A comprehensive guide for US drivers to understand police authority and citizen rights across states, cities, tribal lands, and military zones, with specific focus on commercial truck drivers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
